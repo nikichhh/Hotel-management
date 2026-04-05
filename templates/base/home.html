@@ -1,0 +1,12 @@
+{% extends 'base/base.html' %}
+
+{% block content %}
+<h1>Hotel Reservation System</h1>
+
+{% if user.is_authenticated %}
+    <p>You are logged in as {{ user.username }}</p>
+{% else %}
+    <p>Please login or register.</p>
+{% endif %}
+
+{% endblock %}
