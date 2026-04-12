@@ -21,5 +21,6 @@ from core.views import home_view
 urlpatterns = [
     path('', home_view, name='home'),
     path('accounts/', include('apps.accounts.urls')),
+    path('reservations/', include('apps.reservations.urls')),
     path('admin/', admin.site.urls),
 ]

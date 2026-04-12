@@ -1,0 +1,17 @@
+{% extends 'base/base.html' %}
+
+{% block content %}
+<h2>Active Reservations</h2>
+
+<ul>
+    {% for r in reservations %}
+        <li>
+            {{ r.guest.username }} - Room {{ r.room.number }}
+            ({{ r.start_date }} → {{ r.end_date }})
+        </li>
+    {% empty %}
+        <li>No active reservations</li>
+    {% endfor %}
+</ul>
+
+{% endblock %}
